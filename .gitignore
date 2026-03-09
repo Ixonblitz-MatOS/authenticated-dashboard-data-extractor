@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+.env
+venv/
+storage/auth_state.json
+downloads/*
+screenshots/*
+data/output/*.csv
+data/output/*.json
